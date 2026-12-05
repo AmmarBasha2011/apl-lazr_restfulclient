@@ -1,0 +1,20 @@
+{
+  "name": "lazr_restfulclient",
+  "package": "lazr.restfulclient",
+  "version": "1.0.0",
+  "title": "مكتبة lazr_restfulclient — مكتبة lazr للغة APL للغة APL",
+  "description": "مكتبة lazr للغة APL. كلمات عربية للغة APL تلف حزمة lazr.",
+  "entry": "lazr_restfulclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lazr.restfulclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lazr_restfulclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lazr_restfulclient"
+}

@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة lazr_restfulclient للغة APL
 
 مكتبة lazr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lazr`.
